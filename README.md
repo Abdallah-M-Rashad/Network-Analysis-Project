@@ -28,16 +28,15 @@ Evaluating the predictive power of network features.
 ---
 
 ## 📊 Dataset
-* **Source:** [Stanford SNAP Dataset Repository](https://snap.stanford.edu/data/) *(or specify your exact dataset link here)*
-* **Dataset Name:** `[Insert Dataset Name, e.g., Facebook Social Circles, Epinions, etc.]`
+* **Source:** [Stanford SNAP Dataset Repository | Twitch Social Networks](https://snap.stanford.edu/data/twitch-social-networks.html)
+* **Dataset Name:** `Twitch Social Networks`
 * **Description:** 
-  * **Nodes:** `[Describe what a node represents, e.g., users, papers]`
-  * **Edges:** `[Describe what an edge represents, e.g., friendships, citations]`
-  * **Size:** `[Number of nodes]` nodes and `[Number of edges]` edges.
+  * **Nodes:** `34,118 users`
+  * **Edges:** `429,113 mutual friendships`
 
 ---
 
-## 🛠️ Tools & Technologies
+## Tools & Technologies
 * **Programming Languages:** Python / R *(Keep what you used)*
 * **Network Analysis:** `NetworkX`, `igraph`
 * **Machine Learning:** `scikit-learn`, `caret`, `randomForest`
@@ -46,7 +45,7 @@ Evaluating the predictive power of network features.
 
 ---
 
-## 📂 Repository Structure
+## Repository Structure
 ```text
 ├── data/                   # Raw and processed dataset files
 ├── notebooks/              # Jupyter notebooks for Part A and Part B
@@ -62,7 +61,7 @@ Evaluating the predictive power of network features.
 
 ---
 
-## 🚀 Installation & Usage
+## Installation & Usage
 
 1. **Clone the repository:**
    ```bash
