@@ -27,7 +27,7 @@ Evaluating the predictive power of network features.
 
 ---
 
-## 📊 Dataset
+##  Dataset
 * **Source:** [Stanford SNAP Dataset Repository | Twitch Social Networks](https://snap.stanford.edu/data/twitch-social-networks.html)
 * **Dataset Name:** `Twitch Social Networks`
 * **Description:** 
