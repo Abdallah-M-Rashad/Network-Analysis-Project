@@ -18,7 +18,7 @@ Exploration and quantification of the social structure using network metrics.
 
 ### Part B: Machine Learning (Before vs. After SNA)
 Evaluating the predictive power of network features.
-* **Problem Definition:** [Link Prediction / Node Classification / Clustering] *(Choose one and specify here)*.
+* **Problem Definition:** **Node Classification (Binary)** — Predict whether a Twitch streamer uses explicit language (`mature` label) from node attributes (games played/liked, location, streaming habits) and network-derived features from the mutual-friendship graph.
 * **Feature Engineering:**
   * **Before SNA:** Non-network features (node attributes, raw counts) or simple baselines.
   * **After SNA:** Baseline features + Network features (centrality, community IDs, common neighbors, Jaccard similarity, Adamic-Adar, preferential attachment).
@@ -37,7 +37,7 @@ Evaluating the predictive power of network features.
 ---
 
 ## Tools & Technologies
-* **Programming Languages:** Python / R *(Keep what you used)*
+* **Programming Languages:** Python
 * **Network Analysis:** `NetworkX`, `igraph`
 * **Machine Learning:** `scikit-learn`, `caret`, `randomForest`
 * **Data Manipulation:** `pandas`, `numpy`
