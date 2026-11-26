@@ -54,7 +54,7 @@ Evaluating the predictive power of network features.
 ├── src/                    # Modular Python/R scripts (if applicable)
 ├── images/                 # Generated plots, graphs, and screenshots
 ├── reports/                # Final PDF report and supplementary docs
-│   └── Project Report_[Dataset Name].pdf
+│   └── Project Report_twitch.pdf
 ├── requirements.txt        # Python dependencies
 └── README.md               # Project documentation
 ```
