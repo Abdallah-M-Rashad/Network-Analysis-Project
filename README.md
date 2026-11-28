@@ -48,12 +48,12 @@ Evaluating the predictive power of network features.
 ```text
 ├── data/                   # Raw and processed dataset files
 ├── notebooks/              # Jupyter notebooks for Part A and Part B
-│   ├── PartA_SNA.ipynb     # Network analysis and visualization
+│   ├── PartA_SNA.R         # Network analysis and visualization
 │   └── PartB_ML.ipynb      # Machine learning before/after SNA
 ├── src/                    # Modular Python/R scripts (if applicable)
 ├── images/                 # Generated plots, graphs, and screenshots
 ├── reports/                # Final PDF report and supplementary docs
-│   └── Project Report_[Dataset Name].pdf
+│   └── Project Report_twitch.pdf
 ├── requirements.txt        # Python dependencies
 └── README.md               # Project documentation
 ```
