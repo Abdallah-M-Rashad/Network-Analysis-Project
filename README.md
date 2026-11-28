@@ -37,11 +37,10 @@ Evaluating the predictive power of network features.
 ---
 
 ## Tools & Technologies
-* **Programming Languages:** Python
-* **Network Analysis:** `NetworkX`, `igraph`
-* **Machine Learning:** `scikit-learn`, `caret`, `randomForest`
-* **Data Manipulation:** `pandas`, `numpy`
-* **Visualization:** `matplotlib`, `seaborn`, `Cytoscape` / `Grapistry` *(if used for Part A)*
+* **Part A (SNA):** `R` (`igraph`) — **no Python for Part A**
+* **Part B (ML):** `Python` (`scikit-learn`, `NetworkX`) — R (`caret`, `randomForest`) also acceptable
+* **Data Manipulation:** `pandas`/`numpy` (Python) or base `R` / `tidyverse`
+* **Visualization:** R plotting libraries (Part A) or `matplotlib`/`seaborn` (Part B)
 
 ---
 
