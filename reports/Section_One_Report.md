@@ -6,9 +6,9 @@
 **Author:** Fadynaaim15 (Fady Naaim)  
 **Merge commit:** `5514da00` (fast-forwarded into `main`, based on `a338fe7f`)  
 **Date merged:** 2026-11-30  
-**Report scope:** Section 1 — Data Engineering & Preprocessing ("Before SNA")
+**Report scope:** section 2 — Data Engineering & Preprocessing ("Before SNA")
 
-> **Note:** The PR's `README.md` changes were intentionally excluded from the merge. This report serves as the consolidated technical record of all Section 1 changes and what the pipeline accomplishes, as the author described in the PR README.
+> **Note:** The PR's `README.md` changes were intentionally excluded from the merge. This report serves as the consolidated technical record of all section 2 changes and what the pipeline accomplishes, as the author described in the PR README.
 
 ---
 
@@ -57,7 +57,7 @@ Written to `data/twitch/<LANG>/processed/` for DE, ENGB, ES, PTBR:
 |--------|--------|
 | `requirments.txt` → `requirements.txt` | Filename typo fixed; same six Python packages (networkx, scikit-learn, pandas, numpy, matplotlib, seaborn) |
 
-## 2. Section 1: What the Pipeline Does
+## 2. Section 2: What the Pipeline Does
 
 The pipeline (`src/twitch_preprocessing_pipeline.R`, function `run_pipeline(language)`) performs the following steps for a given Twitch language code:
 
@@ -117,9 +117,9 @@ The PR's README expansion (excluded from the merge) attempted to document:
 - Available vs. tested languages (DE, ENGB, ES, FR, PTBR, RU available; ENGB, ES, PTBR tested)
 - Generated output file specifications (columns, purpose of each CSV)
 - R / `renv` installation and usage instructions
-- Section 1 / Section 2 results placeholders
+- section 2 / Section 2 results placeholders
 
-This report captures that same Section 1 technical content in a dedicated file so the repository `README.md` remains unchanged.
+This report captures that same section 2 technical content in a dedicated file so the repository `README.md` remains unchanged.
 
 ---
 
@@ -138,6 +138,6 @@ This report captures that same Section 1 technical content in a dedicated file s
 
 ## 5. Conclusion
 
-PR #11 delivers a functional, validated "Before SNA" preprocessing pipeline for four Twitch languages (DE, ENGB, ES, PTBR) with majority-class baseline references. The merge includes all source code, R environment configuration (`renv`), and processed outputs. `README.md` was intentionally excluded; this report documents the Section 1 work instead.
+PR #11 delivers a functional, validated "Before SNA" preprocessing pipeline for four Twitch languages (DE, ENGB, ES, PTBR) with majority-class baseline references. The merge includes all source code, R environment configuration (`renv`), and processed outputs. `README.md` was intentionally excluded; this report documents the section 2 work instead.
 
 Follow-up work should resolve the encoding, per-language feature space, runner/documentation alignment, and CI gaps before Section 2 (ML modeling: after-SNA feature comparison) begins.
