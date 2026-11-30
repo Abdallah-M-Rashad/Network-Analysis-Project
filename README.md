@@ -37,27 +37,27 @@ Evaluating the predictive power of network features.
 ---
 
 ## Tools & Technologies
-* **Part A (SNA):** `R` (`igraph`) ΓÇö **no Python for Part A**
-* **Part B (ML):** `Python` (`scikit-learn`, `NetworkX`) ΓÇö R (`caret`, `randomForest`) also acceptable
+* **Part A (SNA):** `R` (`igraph`) **no Python for Part A**
+* **Part B (ML):** `Python` (`scikit-learn`, `NetworkX`), R (`caret`, `randomForest`) also acceptable
 * **Data Manipulation:** `pandas`/`numpy` (Python) or base `R` / `tidyverse`
 * **Visualization:** R plotting libraries (Part A) or `matplotlib`/`seaborn` (Part B)
 
 ---
 
 ## Repository Structure
-```text
-Γö£ΓöÇΓöÇ data/                   # Raw and processed dataset files
-Γö£ΓöÇΓöÇ notebooks/              # Jupyter notebooks for Part A and Part B
-Γöé   Γö£ΓöÇΓöÇ PartA_SNA.R         # Network analysis and visualization
-Γöé   ΓööΓöÇΓöÇ PartB_ML.ipynb      # Machine learning before/after SNA
-Γö£ΓöÇΓöÇ src/                    # Modular Python/R scripts (if applicable)
-Γö£ΓöÇΓöÇ images/                 # Generated plots, graphs, and screenshots
-Γö£ΓöÇΓöÇ reports/                # Final PDF report and supplementary docs
-Γöé   ΓööΓöÇΓöÇ Project Report_twitch.pdf
-Γö£ΓöÇΓöÇ requirements.txt        # Python dependencies
-ΓööΓöÇΓöÇ README.md               # Project documentation
-```
 
+```text
+├── data/                   # Raw and processed dataset files
+├── notebooks/              # Jupyter notebooks for Part A and Part B
+│   ├── PartA_SNA.R         # Network analysis and visualization
+│   └── PartB_ML.ipynb      # Machine learning before/after SNA
+├── src/                    # Modular Python/R scripts (if applicable)
+├── images/                 # Generated plots, graphs, and screenshots
+├── reports/                # Final PDF report and supplementary docs
+│   └── Project Report_twitch.pdf
+├── requirements.txt        # Python dependencies
+└── README.md               # Project documentation
+```
 ---
 
 ## Installation & Usage
