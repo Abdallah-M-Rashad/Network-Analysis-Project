@@ -1,4 +1,4 @@
-# Section One Report — Data Preprocessing Pipeline
+# Section Two Report — Data Preprocessing Pipeline
 
 **Project:** Network-Analysis-Project  
 **Repository:** `Youssef-amr-TheSoloDev/Network-Analysis-Project`  
