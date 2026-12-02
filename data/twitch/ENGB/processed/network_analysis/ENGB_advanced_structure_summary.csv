@@ -1,0 +1,14 @@
+"metric","value"
+"nodes",7126
+"edges",35324
+"density",0.00139145506201653
+"connected_components",1
+"largest_component_nodes",7126
+"largest_component_share",1
+"average_degree",9.91411731686781
+"average_local_clustering_coefficient",0.13092821901472
+"global_clustering_coefficient",0.0424332494798425
+"average_path_length_largest_component",3.6776157289097
+"diameter_largest_component",10
+"degree_centralization",0.0996611765169308
+"betweenness_centralization",0.126409009694624
